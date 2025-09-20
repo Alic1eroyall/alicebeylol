@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to My Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo1.PNG" type="image/png">
+</head>
+<body>
+ 
+  <!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Hoşge</title>
+  <style>
+    
+#start-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('https://mutluresim.com/images/2025/09/20/Xouufq.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+
+    /* Body ve html tam ekran, scroll kapalı başlangıçta */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* Başlangıç ekranı */
+    #start-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: #1e1e1e;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    /* Şık Click to Enter butonu */
+    #enter-btn {
+      padding: 20px 50px;
+      font-size: 24px;
+      cursor: pointer;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+    }
+
+    /* Hover efekti */
+    #enter-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    /* Ana içerik başlangıçta gizli */
+    #main-content {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Başlangıç ekranı -->
+  <div id="start-screen">
+    <button id="enter-btn">Butona Tıkla Dostum :D</button>
+  </div>
+
+  <!-- Ana içerik -->
+  <div id="main-content">
+    <!-- Buraya site içeriğini ekle -->
+    <h1>Hoşgeldin!</h1>
+  </div>
+
+  <script>
+    const btn = document.getElementById("enter-btn");
+    const startScreen = document.getElementById("start-screen");
+    const mainContent = document.getElementById("main-content");
+
+    btn.addEventListener("click", () => {
+      startScreen.style.display = "none";
+      mainContent.style.display = "block";
+      document.body.style.overflow = "auto"; // scroll aç
+    });
+  </script>
+
+</body>
+</html>
+
+    
+
+  <!-- Profil Kartı -->
+  <div class="card">
+    <img src="logo1.PNG" alt="Profil" class="avatar">
+    <h1>AliceBey </h1>
+    <p class="desc">Welcome to My Website</p>
+
+    <!-- Tek Kutu -->
+    <div class="links">
+      <div class="link-box">
+        <img src="logo5.webp" alt="">
+        <span><b>Rise Script</b><br>.gg/gmr7thAvMD</span>
+      </div>
+    </div>
+
+    <!-- Sosyal Medya -->
+    <div class="socials">
+      <a href="https://discord.gg/gmr7thAvMD" target="_blank" rel="noopener">
+  <img src="logo6.PNG" alt="Discord" class="social-icon">
+</a>
+
+<a href="https://open.spotify.com/user/313xv3l7icxswvoqfamlrg2ongti?si=1e79bf0df1a7412a" target="_blank" rel="noopener">
+  <img src="logo2.png" alt="Spotify" class="social-icon">
+</a>
+
+<style>
+  .social-icon{
+    width:48px;
+    height:48px;
+    object-fit:contain;
+    vertical-align:middle;
+  }
+  a { display:inline-block; margin-right:8px; }
+</style>
+    </div>
+  </div>
+
+  <!-- Spotify Player -->
+  <div class="music-player">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0byPyCPX9mfGMiAGVZxasq?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+
+</body>
+</html>

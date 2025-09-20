@@ -1,0 +1,107 @@
+.music-player {
+  background: rgba(20,20,30,0.9);
+  padding: 15px;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+  border: 1px solid red;
+}
+
+/* Genel stil */
+body {
+  background: url("logo3.PNG") no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Kart */
+.card {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 20px;
+  width: 420px;
+  margin: 50px auto;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid red;
+}
+
+.card h1 {
+  margin: 15px 0 5px;
+  font-size: 28px;
+  color: #ff4444;
+  text-shadow: 0 0 8px red;
+}
+
+.desc {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Tek Kutu */
+.links {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.link-box {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 90%;
+  max-width: 380px;
+  transition: transform 0.2s;
+}
+
+.link-box img {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+}
+
+.link-box:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Sosyal Medya */
+.socials {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.socials img {
+  width: 30px;
+  filter: brightness(-10) invert(1);
+  transition: 0.3s;
+}
+
+.socials img:hover {
+  transform: scale(1.2);
+}
+
+/* Spotify Player */
+.music-player {
+  background: rgba(20,20,30,0.9);
+  padding: 15px;
+  border-radius: 20px;
+  width: 420px;
+  margin: 20px auto;
+  border: 1px solid red;
+}
